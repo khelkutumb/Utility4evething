@@ -1,0 +1,21 @@
+# Utility4evething
+
+> Free, lightweight browser-based tools for everyday tasks.
+
+## Main pages
+- https://utility4evething.pages.dev/
+- https://utility4evething.pages.dev/about.html
+- https://utility4evething.pages.dev/privacy.html
+- https://utility4evething.pages.dev/contact.html
+
+## Tools
+- https://utility4evething.pages.dev/tools/word-counter.html
+- https://utility4evething.pages.dev/tools/case-converter.html
+- https://utility4evething.pages.dev/tools/remove-duplicate-lines.html
+- https://utility4evething.pages.dev/tools/text-cleaner.html
+- https://utility4evething.pages.dev/tools/percentage-calculator.html
+- https://utility4evething.pages.dev/tools/age-calculator.html
+- https://utility4evething.pages.dev/tools/date-calculator.html
+- https://utility4evething.pages.dev/tools/random-number.html
+
+All tools are free and designed to run in the visitor's browser. No account is required.
