@@ -23,3 +23,5 @@ Replace the temporary `utility4evething.pages.dev` canonical URLs with the final
 First implementation committed on 2026-12-16.
 
 Deployment path filter updated for all site files.
+
+Automatic Pages deployment path filters are disabled so every main-branch update can deploy.
