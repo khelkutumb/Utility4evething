@@ -19,3 +19,5 @@ The repository includes page-specific titles and descriptions, canonical URLs, W
 
 ## Important before launch
 Replace the temporary `utility4evething.pages.dev` canonical URLs with the final production domain in HTML, sitemap and robots.txt once the domain is assigned. Add a real support email to contact page and add the publisher's exact AdSense line to `ads.txt` only after the AdSense account provides it.
+
+First implementation committed on 2026-12-16.
