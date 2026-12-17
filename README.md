@@ -24,4 +24,6 @@ The repository includes page-specific titles and descriptions, canonical URLs, O
 - Add the exact publisher record to `ads.txt` only after an AdSense account provides the publisher ID and seller details.
 - The Contact page currently uses the repository's public GitHub issue tracker; configure a private support inbox if private customer support is needed.
 
+Automatic Pages deployments watch all repository paths so tool, asset and SEO updates can publish from the main branch.
+
 First implementation committed on 2026-12-16.
