@@ -1,21 +1,45 @@
 # Utility4evething
 
-> Free, lightweight browser-based tools for everyday tasks.
+> Free, lightweight browser-based tools for everyday writing, calculations, development and practical tasks.
 
 ## Main pages
 - https://utility4evething.pages.dev/
 - https://utility4evething.pages.dev/about.html
-- https://utility4evething.pages.dev/privacy.html
+- https://utility4evething.pages.dev/support.html
+- https://utility4evething.pages.dev/faq.html
 - https://utility4evething.pages.dev/contact.html
+- https://utility4evething.pages.dev/privacy.html
+- https://utility4evething.pages.dev/terms.html
 
-## Tools
+## Writing and text tools
 - https://utility4evething.pages.dev/tools/word-counter.html
 - https://utility4evething.pages.dev/tools/case-converter.html
 - https://utility4evething.pages.dev/tools/remove-duplicate-lines.html
 - https://utility4evething.pages.dev/tools/text-cleaner.html
+- https://utility4evething.pages.dev/tools/sort-lines.html
+- https://utility4evething.pages.dev/tools/text-to-slug.html
+
+## Developer tools
+- https://utility4evething.pages.dev/tools/json-formatter.html
+- https://utility4evething.pages.dev/tools/url-encoder.html
+- https://utility4evething.pages.dev/tools/base64-converter.html
+- https://utility4evething.pages.dev/tools/html-entities.html
+- https://utility4evething.pages.dev/tools/uuid-generator.html
+
+## Calculators and everyday tools
 - https://utility4evething.pages.dev/tools/percentage-calculator.html
+- https://utility4evething.pages.dev/tools/discount-calculator.html
+- https://utility4evething.pages.dev/tools/gst-calculator.html
+- https://utility4evething.pages.dev/tools/tip-calculator.html
+- https://utility4evething.pages.dev/tools/loan-calculator.html
+- https://utility4evething.pages.dev/tools/unit-converter.html
 - https://utility4evething.pages.dev/tools/age-calculator.html
 - https://utility4evething.pages.dev/tools/date-calculator.html
 - https://utility4evething.pages.dev/tools/random-number.html
 
-All tools are free and designed to run in the visitor's browser. No account is required.
+## Security and privacy
+- https://utility4evething.pages.dev/tools/password-generator.html
+
+The tools are free and do not require an account. Tool inputs are designed to be processed in the visitor's browser. Normal page requests are still handled by the website host, and third-party font requests may occur as described in the Privacy Policy.
+
+For crawl discovery, see https://utility4evething.pages.dev/robots.txt and https://utility4evething.pages.dev/sitemap.xml.
